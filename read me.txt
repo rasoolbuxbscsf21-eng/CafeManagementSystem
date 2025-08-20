@@ -1,0 +1,7 @@
+				Cafe Billing System (By Suman bai and Rasool Bux) 
+Steps to Run the project
+
+1. Extract the zip folder named java Application 1.
+2. Copy java application 1 folder to Apache Netbeans folder in documents in my pc folder.
+3. Use Apache Netbeans IDE to run the project named java Application 1.
+4. finally run the project.
